@@ -1,16 +1,9 @@
 import { useState, useEffect } from 'react';
+import { Tool } from './types';
 import toolsData from './data/tools.json';
 import { ToolCard } from './components/ToolCard';
 import { ToolListItem } from './components/ToolListItem';
 import './App.css';
-
-interface Tool {
-  id: string;
-  name: string;
-  url: string;
-  description: string;
-  category: string;
-}
 
 function App() {
   const [theme, setTheme] = useState<'light' | 'dark'>('dark');

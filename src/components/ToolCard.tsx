@@ -1,4 +1,4 @@
-import { Tool } from '../data/tools';
+import { Tool } from '../types';
 
 interface ToolCardProps {
   tool: Tool;
