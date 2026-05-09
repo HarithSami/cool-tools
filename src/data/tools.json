@@ -1,0 +1,23 @@
+[
+  {
+    "id": "3d-text-generator",
+    "name": "3D Text Generator",
+    "url": "https://3d-text-tool.vercel.app",
+    "description": "Create beautiful 3D text effects with ease.",
+    "category": "Design"
+  },
+  {
+    "id": "pdf-craft",
+    "name": "PDF Craft",
+    "url": "https://pdfcraft-eta-ashen.vercel.app/",
+    "description": "A powerful tool for crafting and editing PDF documents.",
+    "category": "Productivity"
+  },
+  {
+    "id": "cv-studio",
+    "name": "CV Studio",
+    "url": "https://app.cvstudio.ai",
+    "description": "An AI-powered resume making app to help you land your dream job.",
+    "category": "AI"
+  }
+]
