@@ -19,5 +19,26 @@
     "url": "https://app.cvstudio.ai",
     "description": "An AI-powered resume making app to help you land your dream job.",
     "category": "AI"
+  },
+  {
+    "id": "avnac",
+    "name": "Avnac",
+    "url": "https://avnac.design",
+    "description": "A free Canva alternative for graphic design.",
+    "category": "Design"
+  },
+  {
+    "id": "photopea",
+    "name": "Photopea",
+    "url": "https://www.photopea.com",
+    "description": "A free, powerful online photo editor and Photoshop alternative.",
+    "category": "Design"
+  },
+  {
+    "id": "it-tools",
+    "name": "IT Tools",
+    "url": "https://it-tools.tech",
+    "description": "Handy online tools for developers and people working in IT.",
+    "category": "Development"
   }
 ]
