@@ -40,5 +40,26 @@
     "url": "https://it-tools.tech",
     "description": "Handy online tools for developers and people working in IT.",
     "category": "Development"
+  },
+  {
+    "id": "quickeditvideo",
+    "name": "QuickEditVideo",
+    "url": "https://quickeditvideo.com/",
+    "description": "A privacy-focused, browser-based video editor that allows users to trim, merge, and convert videos.",
+    "category": "Video"
+  },
+  {
+    "id": "edit-video",
+    "name": "Edit.video",
+    "url": "https://edit.video/",
+    "description": "A free, no-account-required online video editor for trimming, cropping, and filtering.",
+    "category": "Video"
+  },
+  {
+    "id": "edit-photo",
+    "name": "Edit.photo",
+    "url": "https://edit.photo/",
+    "description": "A fast and private online photo editor with comprehensive adjustment tools and filters.",
+    "category": "Photo"
   }
 ]
